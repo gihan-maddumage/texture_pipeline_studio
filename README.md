@@ -71,4 +71,4 @@ This project is licensed under the **GNU GPL v3.0 or later**.
 
 If you encounter a bug or would like to request a feature, please use the GitHub **Issues** page.
 
-https://github.com/maddumagegihan51/texture_pipeline_studio/issues
+https://github.com/gihan-maddumage/texture_pipeline_studio/issues
